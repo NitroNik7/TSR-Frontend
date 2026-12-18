@@ -1,0 +1,616 @@
+
+                            <!-- banner code starts here -->
+
+                            <!-- ========================================== -->
+                            <!-- 1. MAIN PAGE BANNER (Floating Bottom Bar) -->
+                            <!-- ========================================== -->
+                            <div id="tsrBannerContainer" class="tsrBannerMainContainer">
+
+                                <div class="tsrBannerSparkleStrip" aria-hidden="true"></div>
+
+                                <!-- Desktop View (>= 992px) -->
+                                <div id="tsrBannerMainDesktop" class="d-none d-lg-block">
+                                    <div
+                                        class="d-flex align-items-center justify-content-between position-relative pe-4">
+                                        <button type="button" class="tsrBannerCloseBtn tsrBannerCloseAction"
+                                            aria-label="Close Banner">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+
+                                        <!-- Left: 2027 Fireworks SVG + Punchy Copy -->
+                                        <div class="d-flex align-items-center gap-3">
+                                            <svg class="tsrBannerYearSvg" viewBox="0 0 130 90"
+                                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <g class="tsrBannerFirework tsrBannerFirework1"
+                                                    stroke="var(--tsrBannerFwColor)" stroke-width="1.4"
+                                                    stroke-linecap="round">
+                                                    <line x1="28" y1="30" x2="28" y2="12" />
+                                                    <line x1="28" y1="30" x2="28" y2="46" />
+                                                    <line x1="28" y1="30" x2="12" y2="30" />
+                                                    <line x1="28" y1="30" x2="44" y2="30" />
+                                                    <line x1="28" y1="30" x2="17" y2="19" />
+                                                    <line x1="28" y1="30" x2="39" y2="19" />
+                                                    <line x1="28" y1="30" x2="17" y2="41" />
+                                                    <line x1="28" y1="30" x2="39" y2="41" />
+                                                </g>
+                                                <g class="tsrBannerFirework tsrBannerFirework2"
+                                                    stroke="var(--tsrBannerFwColor)" stroke-width="1.6"
+                                                    stroke-linecap="round">
+                                                    <line x1="68" y1="22" x2="68" y2="4" />
+                                                    <line x1="68" y1="22" x2="68" y2="39" />
+                                                    <line x1="68" y1="22" x2="50" y2="22" />
+                                                    <line x1="68" y1="22" x2="86" y2="22" />
+                                                    <line x1="68" y1="22" x2="55" y2="9" />
+                                                    <line x1="68" y1="22" x2="81" y2="9" />
+                                                    <line x1="68" y1="22" x2="55" y2="35" />
+                                                    <line x1="68" y1="22" x2="81" y2="35" />
+                                                </g>
+                                                <g class="tsrBannerFirework tsrBannerFirework3"
+                                                    stroke="var(--tsrBannerFwColor)" stroke-width="1.3"
+                                                    stroke-linecap="round">
+                                                    <line x1="104" y1="36" x2="104" y2="22" />
+                                                    <line x1="104" y1="36" x2="104" y2="48" />
+                                                    <line x1="104" y1="36" x2="90" y2="36" />
+                                                    <line x1="104" y1="36" x2="118" y2="36" />
+                                                    <line x1="104" y1="36" x2="94" y2="26" />
+                                                    <line x1="104" y1="36" x2="114" y2="26" />
+                                                </g>
+                                                <text x="65" y="80" text-anchor="middle"
+                                                    font-family="Segoe UI, Arial, sans-serif" font-size="38"
+                                                    font-weight="900" letter-spacing="1" fill="var(--tsrBannerYearFill)"
+                                                    class="tsrBannerYearText">2027</text>
+                                            </svg>
+
+                                            <div class="d-flex flex-column text-start">
+                                                <span class="tsrBannerHeadline">Start 2027 With Sharper Setups</span>
+                                                <span class="tsrBannerSubtext">Pro screeners, charts &amp; alerts — lock
+                                                    in Year-End savings</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Center: Spinning Fireworks Behind Rolling Discount Badge -->
+                                        <div
+                                            class="tsrBannerDiscountCenter position-relative d-flex align-items-center justify-content-center">
+                                            <svg class="tsrBannerBgGraphic tsrBannerSpinPulse" viewBox="0 0 100 100"
+                                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <g fill="none" stroke="#f2d06b" stroke-width="2.5"
+                                                    stroke-linecap="round">
+                                                    <path
+                                                        d="M50 20 L50 5 M70 30 L85 15 M80 50 L95 50 M70 70 L85 85 M50 80 L50 95 M30 70 L15 85 M20 50 L5 50 M30 30 L15 15">
+                                                    </path>
+                                                </g>
+                                                <circle cx="50" cy="50" r="4" fill="#e3242b"></circle>
+                                            </svg>
+                                            <div class="tsrBannerDiscountBadge">
+                                                <span class="tsrBannerDiscountPrefix">Upto</span>
+                                                <span class="tsrBannerDiscountValue"><span
+                                                        class="tsrBannerRollNum">60</span>% Off</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Right: Actions -->
+                                        <div class="d-flex flex-column gap-2">
+                                            <a href="https://www.topstockresearch.com/my/TsrPlans/" target="_blank"
+                                                rel="noopener noreferrer" id="tsrBannerMainCtaDesktop"
+                                                class="btn tsrBannerBtnPrimary">
+                                                Claim offer <i class="fas fa-arrow-right ms-1"></i>
+                                            </a>
+                                            <a href="https://www.topstockresearch.com/my/UserManagement?act=rfd"
+                                                target="_blank" rel="noopener noreferrer" id="tsrBannerMainDemoDesktop"
+                                                class="btn tsrBannerBtnSecondary">
+                                                Book a demo
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Tablet View (576px - 991.98px): 2027 Left | Center Copy + Badge | Actions Right -->
+                                <div id="tsrBannerMainTablet" class="d-none d-sm-block d-lg-none">
+                                    <div class="tsrBannerTabletRow position-relative pe-4">
+                                        <button type="button" class="tsrBannerCloseBtn tsrBannerCloseAction"
+                                            aria-label="Close Banner">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+
+                                        <!-- Left 2027 (auto-hides below 768px so center never overlaps) -->
+                                        <!-- Left 2027 (full desktop SVG, auto-hides below 768px to prevent overlap) -->
+                                        <div class="tsrBannerTabletLeft">
+                                            <svg class="tsrBannerYearSvg tsrBannerYearSvgTablet" viewBox="0 0 130 90"
+                                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <g class="tsrBannerFirework tsrBannerFirework1"
+                                                    stroke="var(--tsrBannerFwColor)" stroke-width="1.4"
+                                                    stroke-linecap="round">
+                                                    <line x1="28" y1="30" x2="28" y2="12" />
+                                                    <line x1="28" y1="30" x2="28" y2="46" />
+                                                    <line x1="28" y1="30" x2="12" y2="30" />
+                                                    <line x1="28" y1="30" x2="44" y2="30" />
+                                                    <line x1="28" y1="30" x2="17" y2="19" />
+                                                    <line x1="28" y1="30" x2="39" y2="19" />
+                                                    <line x1="28" y1="30" x2="17" y2="41" />
+                                                    <line x1="28" y1="30" x2="39" y2="41" />
+                                                </g>
+                                                <g class="tsrBannerFirework tsrBannerFirework2"
+                                                    stroke="var(--tsrBannerFwColor)" stroke-width="1.6"
+                                                    stroke-linecap="round">
+                                                    <line x1="68" y1="22" x2="68" y2="4" />
+                                                    <line x1="68" y1="22" x2="68" y2="39" />
+                                                    <line x1="68" y1="22" x2="50" y2="22" />
+                                                    <line x1="68" y1="22" x2="86" y2="22" />
+                                                    <line x1="68" y1="22" x2="55" y2="9" />
+                                                    <line x1="68" y1="22" x2="81" y2="9" />
+                                                    <line x1="68" y1="22" x2="55" y2="35" />
+                                                    <line x1="68" y1="22" x2="81" y2="35" />
+                                                </g>
+                                                <g class="tsrBannerFirework tsrBannerFirework3"
+                                                    stroke="var(--tsrBannerFwColor)" stroke-width="1.3"
+                                                    stroke-linecap="round">
+                                                    <line x1="104" y1="36" x2="104" y2="22" />
+                                                    <line x1="104" y1="36" x2="104" y2="48" />
+                                                    <line x1="104" y1="36" x2="90" y2="36" />
+                                                    <line x1="104" y1="36" x2="118" y2="36" />
+                                                    <line x1="104" y1="36" x2="94" y2="26" />
+                                                    <line x1="104" y1="36" x2="114" y2="26" />
+                                                </g>
+                                                <text x="65" y="80" text-anchor="middle"
+                                                    font-family="Segoe UI, Arial, sans-serif" font-size="38"
+                                                    font-weight="900" letter-spacing="1" fill="var(--tsrBannerYearFill)"
+                                                    class="tsrBannerYearText">2027</text>
+                                            </svg>
+                                        </div>
+
+                                        <!-- Center Copy + Badge with BgGraphic -->
+                                        <div
+                                            class="tsrBannerTabletCenterDiv d-flex flex-column align-items-center text-center gap-1">
+                                            <span class="tsrBannerHeadline">Upgrade Your 2027 Edge</span>
+                                            <span class="tsrBannerSubtext">Faster scans, cleaner charts</span>
+                                            <div
+                                                class="tsrBannerDiscountCenter position-relative d-flex align-items-center justify-content-center mt-1">
+                                                <svg class="tsrBannerBgGraphic tsrBannerBgGraphicSm tsrBannerSpinPulse"
+                                                    viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"
+                                                    aria-hidden="true">
+                                                    <g fill="none" stroke="#f2d06b" stroke-width="2.5"
+                                                        stroke-linecap="round">
+                                                        <path
+                                                            d="M50 20 L50 5 M70 30 L85 15 M80 50 L95 50 M70 70 L85 85 M50 80 L50 95 M30 70 L15 85 M20 50 L5 50 M30 30 L15 15">
+                                                        </path>
+                                                    </g>
+                                                    <circle cx="50" cy="50" r="4" fill="#e3242b"></circle>
+                                                </svg>
+                                                <div class="tsrBannerDiscountBadge tsrBannerDiscountBadgeSm">
+                                                    <span class="tsrBannerDiscountValue"><span
+                                                            class="tsrBannerDiscountPrefix me-1">Upto</span><span
+                                                            class="tsrBannerRollNum">60</span>% Off</span>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Right Actions -->
+                                        <div class="tsrBannerTabletRight d-flex flex-column gap-2">
+                                            <a href="https://www.topstockresearch.com/my/TsrPlans/" target="_blank"
+                                                rel="noopener noreferrer" id="tsrBannerMainCtaTablet"
+                                                class="btn tsrBannerBtnPrimary">Claim offer</a>
+                                            <a href="https://www.topstockresearch.com/my/UserManagement?act=rfd"
+                                                target="_blank" rel="noopener noreferrer" id="tsrBannerMainDemoTablet"
+                                                class="btn tsrBannerBtnSecondary">Book a demo</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Mobile View (< 576px) -->
+                                <div id="tsrBannerMainMobile" class="d-block d-sm-none">
+                                    <div class="position-relative text-center">
+                                        <button type="button" class="tsrBannerCloseBtn tsrBannerCloseAction"
+                                            aria-label="Close Banner">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+
+                                        <div class="d-flex flex-column align-items-center mb-1">
+                                            <span class="tsrBannerHeadline">2027 Pro Deal Is Live</span>
+                                            <span class="tsrBannerSubtext">Trade smarter, save big</span>
+                                        </div>
+
+                                        <div
+                                            class="tsrBannerDiscountCenter position-relative d-flex align-items-center justify-content-center mx-auto my-2">
+                                            <svg class="tsrBannerBgGraphic tsrBannerBgGraphicSm tsrBannerSpinPulse"
+                                                viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"
+                                                aria-hidden="true">
+                                                <g fill="none" stroke="#f2d06b" stroke-width="2.5"
+                                                    stroke-linecap="round">
+                                                    <path
+                                                        d="M50 20 L50 5 M70 30 L85 15 M80 50 L95 50 M70 70 L85 85 M50 80 L50 95 M30 70 L15 85 M20 50 L5 50 M30 30 L15 15">
+                                                    </path>
+                                                </g>
+                                                <circle cx="50" cy="50" r="4" fill="#e3242b"></circle>
+                                            </svg>
+                                            <div class="tsrBannerDiscountBadge tsrBannerDiscountBadgeSm">
+                                                <span class="tsrBannerDiscountValue"><span
+                                                        class="tsrBannerDiscountPrefix me-1">Upto</span><span
+                                                        class="tsrBannerRollNum">60</span>% Off</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="d-flex align-items-center justify-content-center gap-2">
+                                            <a href="https://www.topstockresearch.com/my/TsrPlans/" target="_blank"
+                                                rel="noopener noreferrer" id="tsrBannerMainCtaMobile"
+                                                class="btn tsrBannerBtnPrimary flex-fill">Claim offer</a>
+                                            <a href="https://www.topstockresearch.com/my/UserManagement?act=rfd"
+                                                target="_blank" rel="noopener noreferrer" id="tsrBannerMainDemoMobile"
+                                                class="btn tsrBannerBtnSecondary flex-fill">Book a demo</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <style>
+                                :root {
+                                    /* Design 2: Recommended Midnight Navy & Royal TSR Blue Theme */
+                                    --tsrBannerBgGradient: linear-gradient(125deg, #09124f 0%, #0f2a7a 48%, #006fbf 100%);
+                                    --tsrBannerBorderColor: #fbbf24;
+                                    --tsrBannerHeadlineColor: #ffffff;
+                                    --tsrBannerSubtextColor: #dbeafe;
+                                    --tsrBannerYearFill: #93c5fd;
+                                    --tsrBannerFwColor: #fde047;
+                                    --tsrBannerBadgeBg: linear-gradient(135deg, #fef08a 0%, #f59e0b 100%);
+                                    --tsrBannerBadgeBorder: #ffffff;
+                                    --tsrBannerBadgeText: #0f172a;
+                                    --tsrBannerPrimaryBtnBg: linear-gradient(135deg, #fde047 0%, #f59e0b 100%);
+                                    --tsrBannerPrimaryBtnText: #0f172a;
+                                    --tsrBannerSecondaryBorder: #bfdbfe;
+                                    --tsrBannerSecondaryText: #ffffff;
+                                    --tsrBannerCloseColor: #fde68a;
+                                    --tsrBannerShadow: 0 14px 30px rgba(9, 18, 79, 0.35), 0 4px 12px rgba(0, 0, 0, 0.18);
+                                }
+
+
+                                .tsrBannerMainContainer {
+                                    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+                                    background: var(--tsrBannerBgGradient);
+                                    border: 2px solid var(--tsrBannerBorderColor);
+                                    border-radius: 12px;
+                                    box-shadow: var(--tsrBannerShadow);
+                                    position: fixed;
+                                    bottom: 16px;
+                                    left: 50%;
+                                    width: 92%;
+                                    max-width: 920px;
+                                    z-index: 1050;
+                                    padding: 12px 22px;
+                                    transform: translateX(-50%);
+                                    overflow: hidden;
+                                    animation: tsrBannerSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+                                }
+
+                                .tsrBannerSparkleStrip {
+                                    position: absolute;
+                                    top: 0;
+                                    left: 0;
+                                    width: 100%;
+                                    height: 3px;
+                                    background: linear-gradient(90deg, transparent 0%, #f59e0b 30%, #3b82f6 65%, transparent 100%);
+                                    opacity: 0.75;
+                                }
+
+                                .tsrBannerCloseBtn {
+                                    position: absolute;
+                                    top: -4px;
+                                    right: -6px;
+                                    background: transparent;
+                                    border: none;
+                                    color: var(--tsrBannerCloseColor);
+                                    font-size: 1.05rem;
+                                    cursor: pointer;
+                                    z-index: 5;
+                                    opacity: 0.75;
+                                    transition: transform 0.2s ease, opacity 0.2s ease;
+                                }
+
+                                .tsrBannerCloseBtn:hover {
+                                    opacity: 1;
+                                    transform: scale(1.15);
+                                }
+
+                                .tsrBannerYearSvg {
+                                    width: 102px;
+                                    height: 68px;
+                                    flex-shrink: 0;
+                                }
+
+                                /* .tsrBannerYearSvgTablet {
+                                    width: 82px;
+                                    height: 56px;
+                                } */
+
+                                /* .tsrBannerYearSvgSm {
+                                    width: 78px;
+                                    height: 54px;
+                                } */
+
+                                .tsrBannerHeadline {
+                                    color: var(--tsrBannerHeadlineColor);
+                                    font-size: 1.32rem;
+                                    font-weight: 800;
+                                    line-height: 1.2;
+                                    z-index: 1;
+                                }
+
+                                .tsrBannerSubtext {
+                                    color: var(--tsrBannerSubtextColor);
+                                    font-size: 0.9rem;
+                                    font-weight: 600;
+                                    opacity: 0.92;
+                                    z-index: 1;
+                                }
+
+                                /* Spinning Fireworks Directly Behind Discount Badge */
+                                .tsrBannerDiscountCenter {
+                                    min-width: 156px;
+                                    min-height: 82px;
+                                }
+
+                                .tsrBannerBgGraphic {
+                                    position: absolute;
+                                    width: 118px;
+                                    height: 118px;
+                                    opacity: 0.42;
+                                    z-index: 0;
+                                    pointer-events: none;
+                                }
+
+                                .tsrBannerBgGraphicSm {
+                                    width: 84px;
+                                    height: 84px;
+                                    opacity: 0.35;
+                                }
+
+                                .tsrBannerDiscountBadge {
+                                    position: relative;
+                                    z-index: 1;
+                                    background: var(--tsrBannerBadgeBg);
+                                    border: 2px solid var(--tsrBannerBadgeBorder);
+                                    border-radius: 10px;
+                                    padding: 6px 24px;
+                                    display: inline-flex;
+                                    flex-direction: column;
+                                    align-items: center;
+                                    justify-content: center;
+                                    color: var(--tsrBannerBadgeText);
+                                    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.2);
+                                    min-width: 136px;
+                                }
+
+                                .tsrBannerDiscountBadgeSm {
+                                    flex-direction: row;
+                                    padding: 4px 16px;
+                                    min-width: unset;
+                                    width: fit-content;
+                                }
+
+                                .tsrBannerDiscountPrefix {
+                                    font-size: 0.75rem;
+                                    font-weight: 700;
+                                    text-transform: uppercase;
+                                    letter-spacing: 0.6px;
+                                    line-height: 1;
+                                }
+
+                                .tsrBannerDiscountValue {
+                                    font-size: 1.55rem;
+                                    font-weight: 900;
+                                    line-height: 1.15;
+                                    font-variant-numeric: tabular-nums;
+                                }
+
+                                .tsrBannerDiscountBadgeSm .tsrBannerDiscountValue {
+                                    font-size: 1.12rem;
+                                }
+
+                                .tsrBannerBtnPrimary {
+                                    position: relative;
+                                    z-index: 1;
+                                    background: var(--tsrBannerPrimaryBtnBg);
+                                    color: var(--tsrBannerPrimaryBtnText) !important;
+                                    border: none;
+                                    font-size: 0.88rem;
+                                    font-weight: 700;
+                                    padding: 6px 20px;
+                                    border-radius: 25px;
+                                    white-space: nowrap;
+                                    box-shadow: 0 4px 10px rgba(29, 78, 216, 0.25);
+                                    transition: transform 0.2s ease, box-shadow 0.2s ease;
+                                }
+
+                                .tsrBannerBtnPrimary:hover {
+                                    transform: translateY(-1px) scale(1.02);
+                                    box-shadow: 0 6px 14px rgba(29, 78, 216, 0.35);
+                                }
+
+                                .tsrBannerBtnSecondary {
+                                    position: relative;
+                                    z-index: 1;
+                                    background: transparent;
+                                    border: 1.5px solid var(--tsrBannerSecondaryBorder);
+                                    color: var(--tsrBannerSecondaryText) !important;
+                                    font-size: 0.85rem;
+                                    font-weight: 700;
+                                    padding: 5px 20px;
+                                    border-radius: 25px;
+                                    white-space: nowrap;
+                                    transition: background 0.2s ease;
+                                }
+
+                                .tsrBannerBtnSecondary:hover {
+                                    background: rgba(29, 78, 216, 0.08);
+                                }
+
+                                /* Tablet 3-Column Layout & Overlap Guard */
+                                .tsrBannerTabletRow {
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: space-between;
+                                    gap: 12px;
+                                }
+
+                                .tsrBannerTabletLeft,
+                                .tsrBannerTabletRight {
+                                    flex: 0 0 auto;
+                                }
+
+                                .tsrBannerTabletCenterDiv {
+                                    flex: 1 1 auto;
+                                    min-width: 0;
+                                }
+
+                                @media (max-width: 992px) {
+                                    .tsrBannerDiscountCenter {
+                                        min-height: 32px;
+                                    }
+                                }
+
+                                @media (max-width: 767.98px) {
+                                    .tsrBannerTabletLeft {
+                                        display: none;
+                                    }
+
+
+                                }
+
+                                /* Animations */
+                                @keyframes tsrBannerSlideUp {
+                                    0% {
+                                        bottom: -100px;
+                                        opacity: 0;
+                                    }
+
+                                    100% {
+                                        bottom: 16px;
+                                        opacity: 1;
+                                    }
+                                }
+
+                                .tsrBannerSpinPulse {
+                                    transform-origin: center;
+                                    animation: tsrBannerSpin 12s linear infinite;
+                                }
+
+                                @keyframes tsrBannerSpin {
+                                    0% {
+                                        transform: scale(0.95) rotate(0deg);
+                                        opacity: 0.32;
+                                    }
+
+                                    50% {
+                                        transform: scale(1.08) rotate(180deg);
+                                        opacity: 0.55;
+                                    }
+
+                                    100% {
+                                        transform: scale(0.95) rotate(360deg);
+                                        opacity: 0.32;
+                                    }
+                                }
+
+                                .tsrBannerFirework {
+                                    transform-box: fill-box;
+                                    transform-origin: center;
+                                    animation: tsrBannerBurst 2.4s ease-in-out infinite;
+                                }
+
+                                .tsrBannerFirework2 {
+                                    animation-delay: 0.6s;
+                                }
+
+                                .tsrBannerFirework3 {
+                                    animation-delay: 1.2s;
+                                }
+
+                                @keyframes tsrBannerBurst {
+
+                                    0%,
+                                    100% {
+                                        transform: scale(0.88);
+                                        opacity: 0.55;
+                                    }
+
+                                    50% {
+                                        transform: scale(1.08);
+                                        opacity: 1;
+                                    }
+                                }
+
+                                @media (max-width: 575.98px) {
+                                    .tsrBannerMainContainer {
+                                        width: 95%;
+                                        padding: 12px 14px;
+                                    }
+
+                                    .tsrBannerHeadline {
+                                        font-size: 1.1rem;
+                                    }
+
+                                    .tsrBannerSubtext {
+                                        font-size: 0.82rem;
+                                    }
+
+                                    .tsrBannerBtnPrimary,
+                                    .tsrBannerBtnSecondary {
+                                        font-size: 0.82rem;
+                                        padding: 6px 12px;
+                                    }
+
+                                    .tsrBannerDiscountCenter {
+                                        min-height: 42px;
+                                    }
+                                }
+                            </style>
+
+                            <script>
+                                document.addEventListener('DOMContentLoaded', function () {
+                                    const tsrBannerCloseBtns = document.querySelectorAll('.tsrBannerCloseAction');
+                                    const tsrBannerContainer = document.getElementById('tsrBannerContainer');
+
+                                    if (tsrBannerCloseBtns.length > 0 && tsrBannerContainer) {
+                                        tsrBannerCloseBtns.forEach(function (btn) {
+                                            btn.addEventListener('click', function () {
+                                                tsrBannerContainer.style.transition = 'transform 0.6s ease, opacity 0.4s ease';
+                                                tsrBannerContainer.style.transform = 'translateX(-50%) translateY(180px)';
+                                                tsrBannerContainer.style.opacity = '0';
+
+                                                setTimeout(function () {
+                                                    tsrBannerContainer.remove();
+                                                }, 600);
+                                            });
+                                        });
+                                    }
+
+                                    const tsrBannerRollEls = document.querySelectorAll('.tsrBannerRollNum');
+                                    const tsrBannerTarget = 60;
+                                    const tsrBannerDuration = 1600;
+                                    const tsrBannerInterval = 40;
+                                    const tsrBannerSteps = Math.floor(tsrBannerDuration / tsrBannerInterval);
+
+                                    if (tsrBannerRollEls.length > 0) {
+                                        let tsrBannerStep = 0;
+                                        const tsrBannerTimer = setInterval(function () {
+                                            tsrBannerStep++;
+                                            const tsrBannerProgress = tsrBannerStep / tsrBannerSteps;
+                                            const tsrBannerEased = 1 - Math.pow(1 - tsrBannerProgress, 3);
+                                            const tsrBannerCurrent = Math.min(tsrBannerTarget, Math.round(tsrBannerTarget * tsrBannerEased));
+                                            const tsrBannerFormatted = String(tsrBannerCurrent).padStart(2, '0');
+
+                                            tsrBannerRollEls.forEach(function (el) {
+                                                el.textContent = tsrBannerFormatted;
+                                            });
+
+                                            if (tsrBannerStep >= tsrBannerSteps) {
+                                                clearInterval(tsrBannerTimer);
+                                                tsrBannerRollEls.forEach(function (el) {
+                                                    el.textContent = String(tsrBannerTarget);
+                                                });
+                                            }
+                                        }, tsrBannerInterval);
+                                    }
+                                });
+                            </script>
+
+                            <!-- banner code ends here -->
